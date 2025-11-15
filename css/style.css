@@ -1,0 +1,368 @@
+/* ==== Halaman Login ==== */
+
+/* Wrapper utama kiri–kanan */
+.login-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    background: #ffffff;
+    padding: 40px 80px;
+    box-sizing: border-box;
+    gap: 80px;
+    position: relative;
+}
+
+/* Garis pemisah */
+.login-wrapper::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 70%;
+    background: #dcdcdc;
+}
+
+.login-illustration {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+.login-illustration img {
+    width: 95%;
+    object-fit: contain;
+}
+
+.login-form-area {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+}
+
+.login-form-area h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-weight: 700;
+    color: #333;
+}
+
+/* Form Input */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.input-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1.5px solid #d0d0d0;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: white;
+}
+
+.input-icon input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.forgot {
+    text-align: right;
+    display: block;
+    margin-top: -8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #555;
+    text-decoration: none;
+}
+
+/* Login Button */
+.full-btn {
+    width: 100%;
+    background: #ffffff;       
+    color: #333;              
+    padding: 12px 0;
+    border-radius: 10px;       
+    border: 1px solid #ccc;    
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.full-btn:hover {
+    background: #f7f7f8;
+    border-color: #bbb;
+    transition: 0.2s ease-in-out;
+}
+
+
+.divider {
+    text-align: center;
+    color: #666;
+    margin: 10px 0;
+}
+
+.social-bottons {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.social-btn {
+    width: 50%;
+    padding: 10px;
+    border: 1.5px solid #cfcfcf;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.signup-text {
+    text-align: center;
+    font-size: 14px;
+    color: #444;
+}
+
+
+/* ==== Halaman Dashboard ==== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #f7f7f8;
+}
+
+.dashboard-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ===== SIDEBAR (Dashboard) ===== */
+.sidebar-wrapper {
+    width: 90px;
+    background: #f0f0f2;
+    border-right: 1px solid #e4e4e4;
+    padding-top: 40px;
+}
+
+/* ===== SIDEBAR (Data Produk) ===== */
+.sidebar-menu {
+    width: 90px;
+    background: #f0f0f2;
+    padding-top: 40px;
+    border-right: 1px solid #e4e4e4;
+}
+
+/* ===== UNIVERSAL SIDEBAR STYLE — IKON RATA TENGAH ===== */
+.sidebar-wrapper ul,
+.sidebar-menu ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 35px;
+    padding: 0;
+}
+
+/* === IKON TEMPLATE YANG DISAMAKAN === */
+.sidebar-wrapper ul li a,
+.sidebar-menu ul li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    font-size: 32px;   
+    text-decoration: none;
+    color: #777;
+}
+
+.sidebar-wrapper ul li a:hover,
+.sidebar-menu ul li a:hover {
+    color: #000;
+    transform: scale(1.1);
+    transition: 0.2s;
+}
+
+/* ===== MAIN CONTENT ===== */
+.dashboard-content {
+    padding: 40px 60px;
+    width: 100%;
+}
+
+.page-title {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 32px;
+}
+
+/* ===== Cards ===== */
+.dashboard-card-container,
+.dashboard-bigbox {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+}
+
+.dashboard-card-container {
+    display: flex;
+    gap: 26px;
+    padding: 35px;
+    margin-bottom: 26px;
+    flex-wrap: wrap;
+}
+
+.dash-card {
+    width: 28%;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 28px 10px;
+    text-align: center;
+}
+
+.dash-card .icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.dash-card .label {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.dash-card .value {
+    font-size: 22px;
+    font-weight: 700;
+    color: #111;
+}
+
+.dashboard-bigbox {
+    height: 150px;
+    padding: 20px;
+}
+
+@media (max-width: 860px) {
+    .dash-card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    .dash-card {
+        width: 100%;
+    }
+}
+
+/* ===== Tombol Lihat Produk ===== */
+.button-container {
+    margin-bottom: 25px;
+}
+
+.btn-product {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #ffffff;
+    color: #333;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-product:hover {
+    background: #f7f7f8;
+    border-color: #bbb;
+    transition: 0.2s ease-in-out;
+}
+
+/* ====  Halaman Data Produk ==== */
+
+.product-card-box {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 30px;
+    width: 100%;
+}
+
+/* ==== Table ==== */
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.styled-table thead tr {
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.styled-table th {
+    text-align: left;
+    padding: 14px 8px;
+    color: #555;
+}
+
+.styled-table td {
+    padding: 16px 8px;
+    border-bottom: 1px solid #efefef;
+    font-size: 16px;
+    color: #333;
+}
+
+/* ==== Tombol Aksi ==== */
+.action-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.action-btn:hover {
+    opacity: 0.6;
+}
+
+/* ==== Navigasi ==== */
+.nav-btn-container {
+    margin: 20px 0;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #ffffff;
+    color: #333;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    display: inline-block;
+    text-align: center;
+    transition: 0.2s ease-in-out;
+}
+
+.nav-btn:hover {
+    background: #f7f7f7;
+    border-color: #bbb;
+}

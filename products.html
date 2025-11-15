@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Daftar Produk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="dashboard-wrapper">
+
+        <!-- SIDEBAR SESUAI GAMBAR -->
+        <aside class="sidebar-menu">
+            <ul>
+                <li><a href="dashboard.html">🏠</a></li>
+                <li><a href="#">🔳</a></li>
+                <li><a href="#">💲</a></li>
+                <li><a href="#">📊</a></li>
+                <li><a href="#">⚙️</a></li>
+            </ul>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-content">
+
+            <!-- TITLE -->
+            <h1 class="page-title">List Data Product</h1>
+
+            <!-- CARD PUTIH BERISI TABEL -->
+            <div class="product-card-box">
+                <table id="productsTable" class="styled-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Product Name</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Data muncul dari JS -->
+                    </tbody>
+                </table>
+            </div>
+            
+            
+            <!-- TOMBOL DITARUH DI PALING BAWAH -->
+            <div class="nav-btn-container" style="margin-top: 25px;">
+                <a href="dashboard.html" class="nav-btn">Kembali ke Dashboard</a>
+                <a href="index.html" class="nav-btn">Logout</a>
+            </div>
+            
+        </main>
+        
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

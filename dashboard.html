@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-wrapper">
+
+        <!-- Sidebar -->
+         <aside class="sidebar-wrapper">
+            <ul>
+                <li><a href="dashboard.html">🏠</a></li>
+                <li><a href="#">🔳</a></li>
+                <li><a href="#">💲</a></li>
+                <li><a href="#">📊</a></li>
+                <li><a href="#">⚙️</a></li>
+            </ul>
+         </aside>
+
+        <!-- Main Content -->
+         <main class="dashboard-content">
+
+            <h1 class="page-title">Dashboard</h1>
+
+            <div class="dashboard-card-container">
+    <div class="dash-card">
+        <div class="icon">👜</div>
+        <p class="label">Total Products</p>
+        <p class="value" id="totalProducts">120</p>
+    </div>
+
+    <div class="dash-card">
+        <div class="icon">👜</div>
+        <p class="label">Total Sales</p>
+        <p class="value" id="totalSales">85</p>
+    </div>
+
+    <div class="dash-card">
+        <div class="icon">💲</div>
+        <p class="label">Total Revenue</p>
+        <p class="value" id="totalRevenue">Rp 12.500.000</p>
+    </div>
+</div>
+
+<!-- Lihat Data Produk-->
+<div class="button-container">
+    <a href="products.html" class="btn-product">Lihat Data Produk</a>
+</div>
+
+<div class="dashboard-bigbox"></div>
+
+         </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
