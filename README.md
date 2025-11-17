@@ -2,6 +2,12 @@ Nama : Akhmad Faiq Mursyidi
 NIM  : 24090109
 Kelas: 3D
 
+ 📌 Link Repository GitHub
+ https://github.com/akhfaiqm/UTS-Akhmad-Faiq-Mursyidi-24090109.git
+
+ 📌 Link GitHub Pages
+https://akhfaiqm.github.io/UTS-Akhmad-Faiq-Mursyidi-24090109/
+ 
 Project UTS Mata Kuliah Pemograman WEB 1
 
 ~ Deskripsi Singkat Project
@@ -65,10 +71,3 @@ Selesai sesuai ketentuan UTS:
  -Edit & delete berjalan
  -Struktur halaman sesuai Figma
  -Terdapat file README.md sesuai instruksi
-
- 📌 Link Repository GitHub
-
-
- 📌 Link GitHub Pages
-
- 
